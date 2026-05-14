@@ -1,0 +1,133 @@
+ /* selects all elements */
+*{
+  margin: 0; /* removes default outer spacing */
+  padding: 0; /* removes default inner spacing */
+  box-sizing: border-box; /* includes padding/border inside width */
+  font-family: sans-serif; /* changes default font */
+}
+
+/* styles whole page */
+body{
+  background-color: #f3f4f6; /* light gray background */
+}
+
+/* main container */
+.parent{
+  width: 100%; /* full width */
+  height: 100vh; /* full screen height */
+  display: flex; /* activates flexbox */
+  justify-content: center; /* horizontal center */
+  align-items: center; /* vertical center */
+  flex-wrap: wrap;
+  gap: 20px;
+
+}
+
+/* card styling */
+.card{
+  width: 350px; /* card width */
+  background-color: white; /* white background */
+  border-radius: 20px; /* rounded corners */
+  padding: 20px; /* inner spacing */
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1); /* shadow effect */
+}
+
+/* top section */
+.top{
+  display: flex; /* flexbox */
+  justify-content: space-between; /* space between image/button */
+  align-items: center; /* vertical alignment */
+}
+
+/* image styling */
+.top img{
+  width: 60px; /* image width */
+  height: 60px; /* image height */
+  border-radius: 12px; /* rounded image */
+  object-fit: cover; /* prevents stretching */
+}
+
+/* button styling */
+.top button{
+  padding: 8px 14px; /* inner spacing */
+  border: none; /* removes border */
+  background-color: #eef2ff; /* light blue background */
+  color: #4338ca; /* text color */
+  border-radius: 10px; /* rounded button */
+  display: flex; /* flexbox */
+  align-items: center; /* vertical alignment */
+  gap: 5px; /* space between text/icon */
+  cursor: pointer; /* hand cursor */
+  font-weight: 600; /* bold text */
+}
+
+/* center section */
+.center{
+  margin-top: 20px; /* top spacing */
+}
+
+/* company name row */
+.center h1{
+  font-size: 20px; /* text size */
+  display: flex; /* flexbox */
+  justify-content: space-between; /* spacing */
+  align-items: center; /* vertical alignment */
+}
+
+/* span styling */
+.center h1 span{
+  font-size: 14px; /* smaller text */
+  color: gray; /* gray color */
+  font-weight: 400; /* normal thickness */
+}
+
+/* job title */
+.center h2{
+  margin-top: 10px;
+  font-size: 24px;
+  color: #111827;
+  height: 70px;
+}
+
+/* tags container */
+.center div{
+  display: flex; /* flexbox */
+  gap: 10px; /* spacing between tags */
+  margin-top: 15px; /* top spacing */
+}
+
+/* common tag styling */
+.center h3,
+.center h4{
+  background-color: #f3f4f6; /* light gray background */
+  padding: 6px 12px; /* inner spacing */
+  border-radius: 8px; /* rounded corners */
+  font-size: 14px; /* text size */
+  font-weight: 500; /* medium bold */
+}
+
+/* bottom section */
+.bottom{
+  margin-top: 25px; /* top spacing */
+  border-top: 1px solid #e5e7eb; /* top border */
+  padding-top: 15px; /* top inner spacing */
+}
+
+/* bottom row */
+.bottom div{
+  display: flex; /* flexbox */
+  justify-content: space-between; /* space between items */
+  align-items: center; /* vertical alignment */
+}
+
+/* salary styling */
+.bottom h5{
+  font-size: 20px; /* text size */
+  color: #2563eb; /* blue color */
+}
+
+/* location styling */
+.bottom p{
+  color: gray; /* gray text */
+  font-size: 15px; /* text size */
+}
