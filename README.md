@@ -1,16 +1,104 @@
-# React + Vite
+# Job Card UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Job Card UI built using React. This project displays job listings in clean card layouts with company logos, role details, salary, tags, and location information.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Responsive Job Cards UI
+* Company logo support
+* Role and salary display
+* Job tags (Full Time, Senior Level, etc.)
+* Clean modern design
+* Reusable React components
+* Dynamic rendering using arrays and `.map()`
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* JavaScript
+* CSS
+* Vite
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+src/
+ ├── components/
+ │    └── Card.jsx
+ ├── App.jsx
+ ├── main.jsx
+ └── index.css
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/job-card-ui.git
+```
+
+Go to project folder:
+
+```bash
+cd job-card-ui
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start development server:
+
+```bash
+npm run dev
+```
+
+## 💻 Example Job Data
+
+```js
+const jobs = [
+  {
+    company: "Google",
+    logo: "https://logo.clearbit.com/google.com",
+    posted: "2 days ago",
+    role: "Frontend Developer",
+    tag1: "Full Time",
+    tag2: "Senior Level",
+    salary: "$140/hr",
+    location: "Bangalore, India"
+  }
+]
+```
+
+## 📸 Preview
+
+A clean card-based interface for displaying job opportunities similar to modern hiring platforms.
+
+## 📚 What I Learned
+
+* React component structure
+* Props handling
+* Array mapping in React
+* Reusable UI components
+* CSS styling and layouts
+* Dynamic rendering
+
+## 🔮 Future Improvements
+
+* Add search functionality
+* Add filters for jobs
+* Backend integration
+* Dark mode
+* Apply button functionality
+* API integration
+
+## 🤝 Contributing
+
+Feel free to fork this project and improve it.
+
+## 📄 License
+
+This project is open-source and available under the MIT Lic
